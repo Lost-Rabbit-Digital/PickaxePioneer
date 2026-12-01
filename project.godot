@@ -19,6 +19,8 @@ config/icon="uid://bltgcg187nud0"
 
 [autoload]
 
+LRDProfilerDebugger="*res://addons/lrd_profiler_debugger/lrd_profiler_debugger.gd"
+
 GameManager="*res://src/autoload/GameManager.gd"
 EventBus="*res://src/autoload/EventBus.gd"
 SoundManager="*res://src/autoload/SoundManager.gd"
@@ -45,7 +47,7 @@ project/assembly_name="Pickaxe Pioneer"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/manage_user_data/plugin.cfg")
+enabled=PackedStringArray("res://addons/manage_user_data/plugin.cfg", "res://addons/lrd_profiler_debugger/plugin.cfg")
 
 [input]
 
